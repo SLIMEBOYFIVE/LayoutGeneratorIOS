@@ -1,3 +1,8 @@
+## THIS IS NOT OFFICIAL!!! 
+
+This is a iOS port
+
+
 # LayoutGenerator
 
 Procedurally generate Geometry Dash layouts
